@@ -1,113 +1,111 @@
 <div align="center">
 
-# Engine Lab · 发动机实验室
+# Engine Lab
 
-**一台可以旋转、拆解、调速的交互式 3D 发动机。**
+**Explore an interactive 3D turbocharged engine. Rotate it, take it apart, and watch the mechanics in motion.**
 
-**简体中文** · [English](README.en.md)
+**English** · [简体中文](README.zh-CN.md)
 
 ![MIT License](https://img.shields.io/badge/License-MIT-2ea44f)
 ![WebGL](https://img.shields.io/badge/WebGL-2.0-orange)
 ![Platform](https://img.shields.io/badge/Platform-PC%20%7C%20Mobile-blue)
 
-免安装 · 无需构建 · 支持触摸与键鼠 · 离线运行
+No installation · No build step · Touch and mouse controls · Offline-capable
 
 </div>
 
-在浏览器里拆开一台 1.5T 直列四缸发动机，观察活塞、连杆、曲轴和气门如何配合。支持电脑和手机，无需安装依赖或构建项目。模型、材质、图表与声音均在本地生成。
+Engine Lab is a browser-based interactive model of a 1.5-liter turbocharged inline-four engine. Explore how the pistons, connecting rods, crankshaft, valves and turbocharger work together. The geometry, materials, charts and synthesized sound are generated locally in your browser.
 
-## 在线体验 / Live Demo
+## Play online
 
-### [▶ 国内直连版 / Mainland China mirror](https://gicp.fun/s/p9sl8n/)
+- [**Launch Engine Lab (GitHub Pages)**](https://w2576179344.github.io/engine-lab/)
+- [**Mainland China mirror**](https://gicp.fun/s/p9sl8n/) — free, no account or password required.
 
-[GitHub Pages 国际访问版 / Global demo](https://w2576179344.github.io/engine-lab/)
+The simulator also runs locally by opening `index.html` alongside the other source files. The current simulator interface is in Simplified Chinese; this documentation is available in English.
 
-打开网址即可使用，也可下载源码后直接打开 `index.html`，无需安装。
+## Screenshots
 
-## 实际运行截图 / Screenshots
+<p align="center"><img src="docs/cutaway.jpg" alt="Cutaway view showing pistons, crankshaft and turbocharger" width="100%"></p>
 
-<p align="center"><img src="docs/cutaway.jpg" alt="剖视模式：观察活塞、曲轴和涡轮" width="100%"></p>
-
-<p align="center">四缸发动机剖视 · Cutaway</p>
+<p align="center">Interactive cutaway of the inline-four engine</p>
 
 <table>
 <tr>
-<td width="50%"><img src="docs/exploded.jpg" alt="拆解模式"><br><strong>拆解结构 · Exploded view</strong></td>
-<td width="50%"><img src="docs/instruments.jpg" alt="运行仪表"><br><strong>运行仪表 · Live instruments</strong></td>
+<td width="50%"><img src="docs/exploded.jpg" alt="Exploded engine assembly"><br><strong>Exploded view</strong></td>
+<td width="50%"><img src="docs/instruments.jpg" alt="Real-time simulation instruments"><br><strong>Live instruments</strong></td>
 </tr>
 </table>
 
-以上为 GitHub Pages 实际运行画面。
+Screenshots captured from the actual running application on GitHub Pages.
 
-## 亮点
+## Features
 
-- **真实机械结构**：1.5T DOHC 16 气门直列四缸，18 组零件，支持整机、剖视、拆解及单独观察。
-- **可控的机械动画**：调节转速与节气门、慢放及逐帧观察四冲程；查看模拟扭矩、功率、增压与缸压。
-- **交互式三维视角**：自由旋转、平移、缩放；手机双指操作，电脑独立数据面板。
-- **本地运行**：几何、材质、图表与模拟音效由浏览器生成，不依赖外部 CDN。
+- **Detailed mechanical model:** A 1.5T DOHC, 16-valve inline-four with 18 component groups. Switch between assembled, cutaway, exploded and isolated-component views.
+- **Interactive simulation:** Adjust RPM and throttle independently, slow down the animation or step through the four-stroke cycle. Follow simulated torque, power, boost and cylinder pressure.
+- **3D navigation:** Rotate, pan and zoom freely. Mobile supports multitouch gestures; desktop offers a dedicated instrument panel.
+- **Self-contained:** Geometry, materials, charts and simulated audio are generated in the browser. No external CDN is needed for the application.
 
-## 快速体验
+## Getting started
 
-完整解压后，用现代浏览器打开 `index.html`。请保留同目录的样式和脚本文件。
+Extract the entire project and open `index.html` in a modern browser. Keep the adjacent CSS and JavaScript files together.
 
-1. 保持「剖视」，从「怠速」切到「加速」，观察活塞运动和仪表读数的变化。
-2. 暂停后点选一个气缸，再拖动彩色的 720° 循环条，逐段查看做功、排气、进气和压缩。
-3. 打开「零件库」，选择「活塞组」或「曲轴」。点击「单独查看」可以隔离该组零件，点「恢复总成」回到装配状态。
-4. 打开「运行数据」查看仪表、特性曲线、缸压和规格。宽屏下可以边看数据边调转速、节气门。
+1. Start in **Cutaway** (剖视) mode. Switch from **Idle** (怠速) to **Acceleration** (加速) and watch the pistons and instruments respond.
+2. Pause the animation, select a cylinder and drag the colored 720° cycle bar to examine the power, exhaust, intake and compression strokes.
+3. Open the **Parts Library** (零件库), select the piston assembly or crankshaft, and choose **Isolate** (单独查看). Use **Restore assembly** (恢复总成) to return.
+4. Open **Live Data** (运行数据) to see gauges, characteristic curves, cylinder pressure and specifications. On wide screens, the data panel remains visible while adjusting RPM and throttle.
 
-> 转速与节气门可独立调节，便于比较不同工况。转速、缸压、扭矩、功率和温度均为教学模拟值。增压表显示相对大气压的压力，缸压采用绝对压力。请勿将数据用于实车调校或故障诊断。
+> Engine Lab is intended for education and exploration. RPM, cylinder pressure, torque, power and temperature are simulated values, not manufacturer measurements. Boost is measured relative to atmospheric pressure; cylinder pressure is absolute. Do not use these values for real-world vehicle tuning or fault diagnosis.
 
-## 操作
+## Controls
 
-| 操作 | 电脑 | 手机 |
+| Action | Desktop | Mobile |
 | --- | --- | --- |
-| 旋转与缩放 | 左键拖动、滚轮缩放 | 单指拖动、双指捏合 |
-| 平移 | 右键或中键拖动，或按住 Shift 再左键拖动 | 双指同向拖动 |
-| 复位 | 双击模型或按 R | 双击模型 |
-| 调速 | 底部滑块，或按 ↑ / ↓ 每次调整 50 rpm | 在「调速」页拖动滑块 |
-| 查看冲程 | 点选气缸，拖动彩色循环条 | 切到「循环」后点气缸 |
-| 清屏 | 按 F，再单击画面调出精简控制条 | 点右上角清屏图标，再轻点画面调速 |
+| Rotate / zoom | Left-drag / mouse wheel | One-finger drag / pinch |
+| Pan | Right- or middle-drag, or Shift + left-drag | Two-finger drag |
+| Reset view | Double-click model or press R | Double-tap model |
+| Adjust RPM | Bottom slider or ↑ / ↓ in 50 rpm increments | Open 调速 (Speed) and drag slider |
+| Inspect strokes | Select cylinder and drag colored cycle bar | Open 循环 (Cycle) and select cylinder |
+| Clear interface | Press F, then click the view for compact controls | Tap the clear-view icon, then tap the model |
 
-**键盘快捷键**　在模型区域使用空格播放或暂停，← / → 每次移动曲轴 15°，1 / 2 / 3 切换整机、剖视和拆解，+ / − 缩放。Esc 关闭菜单、退出清屏或取消选择。滑块获得焦点时，方向键直接调节滑块。键盘通过 Tab 选中按钮时，可用空格激活按钮。
+**Keyboard shortcuts:** In the model area, Space plays/pauses; ← / → steps the crankshaft by 15°; 1 / 2 / 3 switches assembled, cutaway and exploded views; + / − zooms. Esc closes menus, exits clear view or deselects. When a slider has focus, arrow keys adjust it. Use Tab to focus controls and Space to activate a focused button.
 
-**显示与声音**　点齿轮可在自动、低、中、高、极高之间切换。极高画质会提高分辨率与细节，建议先用自动。支持 WebGL 2 时优先使用硬件渲染，无法启用时会尝试软件绘制。音效默认关闭，点击扬声器开启。慢放倍率只影响动画，音效跟随模拟转速。暂停或切到后台时会静音。
+**Graphics and sound:** Open Settings to select Auto, Low, Medium, High or Ultra. Auto is recommended initially. Ultra increases resolution and detail. WebGL 2 hardware rendering is preferred, with a software rendering fallback where possible. Sound is off by default; enable it with the speaker button. Slow motion changes only the animation; audio follows simulated RPM. Audio is muted when paused or the tab is in the background.
 
-## 本地开发
+## Local development
 
-如浏览器限制本地文件的音频或脚本访问，可在包含 `index.html` 的目录中使用 Python 3 启动本地服务。
+If your browser restricts sound or scripts opened from local files, start a local HTTP server in the project directory:
 
 ```bash
 python -m http.server 8080 --bind 127.0.0.1
 ```
 
-打开 [本地预览](http://127.0.0.1:8080/)。部分系统需将命令中的 `python` 换成 `python3` 或 `py`。在终端按 Ctrl+C 停止服务。
+Open [http://127.0.0.1:8080/](http://127.0.0.1:8080/). Depending on your system, use `python3` or `py` instead of `python`. Press Ctrl+C in the terminal to stop the server.
 
-| 文件 | 内容 |
+| File | Purpose |
 | --- | --- |
-| `index.html` | 页面入口、结构、内嵌图标 |
-| `studio.css` | 桌面分栏、宽屏、移动端、清屏模式 |
-| `studio.js` | 输入控制、动画循环、燃烧效果、仪表与视角 |
-| `model.js` | 18 组零件的几何结构、装配位置与运动关系 |
-| `render.js` | 相机、材质、光影、零件拾取及软件渲染 |
-| `kit.js` | 随项目提供的压缩脚本，含 three.js 相关代码、工况模拟、图表与合成音效 |
-| `THIRD_PARTY_NOTICES.txt` | 随附第三方组件的来源和许可全文 |
-| `README.md` | 操作、开发与部署说明 |
+| `index.html` | Entry point, page structure and inline icons |
+| `studio.css` | Desktop, wide-screen, mobile and clear-view layouts |
+| `studio.js` | Input, animation loop, combustion effects, gauges and views |
+| `model.js` | Geometry, assembly positions and motion of 18 component groups |
+| `render.js` | Camera, materials, lighting, component picking and software rendering |
+| `kit.js` | Bundled scripts including three.js, simulation, charts and synthesized audio |
+| `THIRD_PARTY_NOTICES.txt` | Third-party attribution and license texts |
 
-想修改零件的名称或说明，可从 `model.js` 中的 `info` 开始。调整桌面布局可查看 `studio.css` 末尾的媒体查询，修改交互可查看 `studio.js` 中的 `syncPanelLayout`、`tune` 和键盘事件处理。无需从外部 CDN 加载资源。
+To change component names or descriptions, start with `info` in `model.js`. Responsive layout rules are near the end of `studio.css`; interaction logic lives in `syncPanelLayout`, `tune` and the keyboard handlers in `studio.js`.
 
-## 发布到 GitHub Pages
+## Deployment
 
-1. 将源码文件提交到仓库根目录。打开仓库首页应能直接看到 `index.html`。
-2. 在仓库的 **Settings → Pages** 中，找到 **Build and deployment**，将 **Source** 设为 **Deploy from a branch**。
-3. 选择源码分支（例如 `main`），目录选 **/(root)**，点击 **Save**。发布完成后，在 Pages 设置页打开 GitHub 提供的网址。
-4. 更新时提交修改后的文件。若浏览器还显示旧版，可尝试强制刷新，并检查入口文件中的资源版本号。
+1. Commit the source files to a repository root containing `index.html`.
+2. In GitHub, open **Settings → Pages → Build and deployment**, and select **Deploy from a branch**.
+3. Select `main` and **/(root)**, then save. Once deployed, open the URL shown under Pages.
+4. To publish updates, commit the revised files. If a browser shows the older version, refresh and check the asset version parameters in the HTML.
 
-参阅 GitHub 官方文档中的[上传文件](https://docs.github.com/zh/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)与[设置 Pages 发布源](https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
+See the official [GitHub Pages deployment guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
-## 第三方组件
+## License
 
-组件许可见 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。分发时请保留相应的版权与许可声明。项目原创部分使用 [MIT 许可](LICENSE)，允许任何人使用、修改、转载与商业使用，保留版权和许可声明即可。第三方组件仍适用其各自的许可。
+The original project is released under the [MIT License](LICENSE). You are free to use, modify, redistribute and commercially use it, provided the required copyright and license notice is retained. Bundled third-party components remain subject to their respective licenses; see [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
-## 贡献
+## Contributing
 
-欢迎提交 Issue、Pull Request，反馈浏览器兼容性、交互体验及机械结构的改进建议。
+Issues and pull requests are welcome, especially for browser compatibility, interaction improvements and mechanical accuracy.
