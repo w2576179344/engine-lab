@@ -4,7 +4,7 @@
 
 **Explore an interactive 3D turbocharged engine. Rotate it, take it apart, and watch the mechanics in motion.**
 
-[简体中文](README.md) · **English**
+**English** · [简体中文](README.zh-CN.md)
 
 ![MIT License](https://img.shields.io/badge/License-MIT-2ea44f)
 ![WebGL](https://img.shields.io/badge/WebGL-2.0-orange)
