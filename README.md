@@ -14,6 +14,27 @@
 
 在浏览器里拆开一台 1.5T 直列四缸发动机，观察活塞、连杆、曲轴和气门如何配合。支持电脑和手机，无需安装依赖或构建项目。模型、材质、图表与声音均在本地生成。
 
+## 在线体验 / Live Demo
+
+### [▶ 立即体验发动机实验室](https://w2576179344.github.io/engine-lab/)
+
+打开网址即可使用，也可下载源码后直接打开 `index.html`，无需安装。
+
+## 实际运行截图 / Screenshots
+
+<p align="center"><img src="docs/cutaway.jpg" alt="剖视模式：观察活塞、曲轴和涡轮" width="100%"></p>
+
+<p align="center">四缸发动机剖视 · Cutaway</p>
+
+<table>
+<tr>
+<td width="50%"><img src="docs/exploded.jpg" alt="拆解模式"><br><strong>拆解结构 · Exploded view</strong></td>
+<td width="50%"><img src="docs/instruments.jpg" alt="运行仪表"><br><strong>运行仪表 · Live instruments</strong></td>
+</tr>
+</table>
+
+以上为 GitHub Pages 实际运行画面。
+
 ## 亮点
 
 - **真实机械结构**：1.5T DOHC 16 气门直列四缸，18 组零件，支持整机、剖视、拆解及单独观察。
