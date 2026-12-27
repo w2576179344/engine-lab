@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0f12"><title>1.5T 直列四缸 · 发动机实验室</title>
+<link rel="stylesheet" href="studio.css?v=4">
+<script defer src="kit.js"></script><script defer src="model.js?v=4"></script><script defer src="render.js?v=4"></script><script defer src="studio.js?v=4"></script>
+</head>
+<body data-tab="drive">
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="logo" viewBox="0 0 32 32"><path d="M2 25 12 6h5L7 25zm8 0L20 6h5L15 25zm8 0L28 6h4L22.5 25z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="settings" viewBox="0 0 24 24"><path d="m10 3 .5-1h3L14 4l2.4 1.1 2.1-.8L21 7l-1 2 .8 2 1.7 1v2l-2 .9-.9 2.1.6 2.1-2.3 2.1-2.1-.9-2 .7-.9 1H10l-.7-1.6-2.2-.9-2 .5-2.2-2.4.9-2.1L3 14l-1.5-1v-2l1.8-1 .9-2.1-.7-2 2.4-2 2 .8L10 4Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+<symbol id="resetIcon" viewBox="0 0 24 24"><path d="M4 10A8 8 0 1 1 6 18M4 5v5h5"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></symbol>
+<symbol id="part" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5zm0 0 9 5 9-5m-9 5v10"/></symbol>
+<symbol id="cutaway" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5zm0 0 9 5 9-5m-9 5v10M7 9v10m10-9v9M7.5 4.5 17 9"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v17h18M6 15l4-5 4 2 6-8"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1"/></symbol>
+<symbol id="label" viewBox="0 0 24 24"><path d="M3 3h8l10 10-8 8L3 11Z"/><circle cx="8" cy="8" r="1.6"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+<symbol id="blind" viewBox="0 0 24 24"><path d="M2 3l20 18M4.2 8.6 2 12s3.6 7 10 7l3.1-.5M8.5 5.5 12 5c6.4 0 10 7 10 7l-2.8 3.6M9 10a3 3 0 0 0 4.1 4.9"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m6 4 13 8-13 8z"/></symbol>
+<symbol id="step" viewBox="0 0 24 24"><path d="m5 5 10 7-10 7zM19 5v14"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="tune" viewBox="0 0 24 24"><path d="M3 7h5m4 0h9M3 17h9m4 0h5"/><circle cx="10" cy="7" r="2.5"/><circle cx="14" cy="17" r="2.5"/></symbol>
+<symbol id="dial" viewBox="0 0 24 24"><path d="M3 18a10 10 0 1 1 18 0H3Zm9-4 5-6M6 11l1 1m5-7v2"/><circle cx="12" cy="14" r="1"/></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-35 12 12)"/><circle cx="12" cy="12" r="7"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><path d="M3 8h5V3m8 0v5h5M3 16h5v5m8 0v-5h5"/></symbol>
+<symbol id="focus" viewBox="0 0 24 24"><path d="M3 8V5q0-2 2-2h3m8 0h3q2 0 2 2v3M3 16v3q0 2 2 2h3m8 0h3q2 0 2-2v-3"/><circle cx="12" cy="12" r="2.8"/></symbol></defs></svg>
+<header>
+<div class="brand"><svg><use href="#logo"/></svg><strong>发动机实验室</strong><span>ENGINE LAB</span><b>1.5<em>T</em> 直列四缸</b></div>
+<nav><button data-open="parts"><i data-icon="list"></i>零件库</button><button data-open="gauges"><i data-icon="chart"></i><span><span>运行</span>数据</span></button></nav>
+<div class="util"><button id="audio" title="开启声音" aria-label="开启声音"><i data-icon="mute"></i></button><button id="prefs" data-open="prefs" title="设置" aria-label="设置"><i data-icon="settings"></i></button><button id="fullscreen" title="清屏查看 (F)" aria-label="清屏查看" aria-keyshortcuts="F"><i data-icon="focus"></i></button><button id="native" data-action="native" hidden aria-label="浏览器全屏" title="浏览器全屏"><i data-icon="full"></i></button></div>
+</header>
+<main><button id="exitFocus" aria-label="退出清屏" title="退出清屏"><i data-icon="shrink"></i></button>
+<div class="model-title"><h1><em>1.5<span>T</span></em> 直列四缸</h1><p>涡轮增压 <b>·</b> DOHC <b>·</b> 16 气门</p></div>
+<div id="operating"><span class="lamp"></span><span id="running">运行中</span><span id="slow">1/50 慢放</span></div>
+<div id="viewport"><div class="shadow"></div><canvas id="scene" aria-label="可旋转的四缸发动机三维模型" tabindex="0"></canvas><canvas id="fx" aria-hidden="true"></canvas><div id="labels"></div></div>
+<div class="meters"><div><label><span>转速 </span><small>rpm</small></label><output id="rVal">1500</output><div id="rpmLine"></div></div><div><label><span>扭矩 </span><small>N·m</small></label><output id="tVal">–</output></div><div><label><span>功率 </span><small>kW</small></label><output id="pVal">–</output></div><div><label><span>增压 </span><small>bar</small></label><output id="bVal">–</output></div></div>
+<div id="explodeControl" hidden><label for="exp">拆解程度</label><input type="range" id="exp" min="0" max="100" value="100"><output id="expVal">100%</output></div>
+<button id="restore" hidden>恢复全部零件</button>
+<div id="toast" hidden role="status"></div>
+</main>
+<footer>
+<div class="toolbar"><div id="mode" class="seg"><button data-mode="whole"><i data-icon="part"></i>整机</button><button class="on" data-mode="cut"><i data-icon="cutaway"></i>剖视</button><button data-mode="explode"><i data-icon="layers"></i>拆解</button></div>
+<div class="mouse-tip">左键旋转　·　滚轮缩放　·　右键平移</div>
+<div class="readout"><span class="lamp"></span><b id="actual"></b> rpm <span class="extra"><b id="actualTorque"></b> N·m</span><span class="extra"><b id="actualPower"></b> kW</span></div>
+<div id="rail"><button id="reset" aria-label="复位视角" title="复位视角 (R)" aria-keyshortcuts="R"><i data-icon="resetIcon"></i></button><button id="tag" aria-label="零件标签" title="零件标签"><i data-icon="label"></i></button><span></span><button id="in" aria-label="放大" title="放大 (+)" aria-keyshortcuts="Plus"><i data-icon="plus"></i></button><button id="out" aria-label="缩小" title="缩小 (-)" aria-keyshortcuts="-"><i data-icon="minus"></i></button></div>
+<div id="views"><button id="view" aria-expanded="false" aria-controls="viewList" title="切换视角" aria-label="切换视角"><i data-icon="orbit"></i><span>立体视角</span></button><div class="choices" id="viewList" hidden><button data-view="iso">立体视角</button><button data-view="front">正视图</button><button data-view="side">侧视图</button><button data-view="top">俯视图</button><button data-view="back">背视图</button></div></div>
+
+</div>
+
+<div class="console">
+<section id="card" hidden><button id="dismiss" class="icon" aria-label="取消选择"><i data-icon="close"></i></button><h2></h2><p></p><div><button id="solo">单独查看</button><button id="hide">隐藏零件</button><button data-action="detailDrive"><i data-icon="tune"></i>调速</button></div></section>
+<div class="deck">
+<div id="topline"><div class="cycle-title"><i data-icon="dial"></i><span id="tracking">1 缸循环</span> <output id="degrees">0°</output><span>/ 720°</span></div><div class="order">点火顺序　<strong>1 · 3 · 4 · 2</strong></div></div>
+<div class="deckbar"><div class="transport"><button id="playPause" title="播放 / 暂停 (空格)" aria-keyshortcuts="Space" aria-label="暂停"><i data-icon="pause"></i></button><button id="next" title="前进 15°" aria-label="前进 15°"><i data-icon="step"></i></button><button id="speed" aria-label="切换慢放速度">1/50×</button></div>
+<div id="tabs" role="group" aria-label="控制区"><button data-tab="drive" aria-pressed="true"><i data-icon="tune"></i>调速</button><button data-tab="strokes" aria-pressed="false"><i data-icon="dial"></i>循环</button></div></div>
+<div class="cycle"><div class="colored" id="colored"><span></span><span></span><span></span><span></span><i></i></div><input aria-label="曲轴循环角度" type="range" id="scrub" min="0" max="720" step="1" value="0"><div class="ticks"><span>0°</span><span>180°</span><span>360°</span><span>540°</span><span>720°</span></div></div>
+<div class="tuning"><label><span>目标转速</span> <input aria-label="目标转速" type="range" id="rpm" min="800" max="6200" step="50" value="1500"><output id="rpmVal">1500</output></label><label><span>节气门</span> <input aria-label="节气门" type="range" id="throttle" min="0" max="100" value="40"><output id="throttleVal">40%</output></label>
+<div class="presets"><button data-preset="800,8">怠速</button><button data-preset="1800,32">巡航</button><button data-preset="3500,90">加速</button><button data-preset="5500,100">全负荷</button></div></div>
+<div id="cylinders"></div>
+</div>
+</div>
+</footer>
+<div id="scrim" hidden></div><aside id="drawer" role="dialog" aria-modal="true" aria-labelledby="panelTitle" hidden><div class="dhead"><h2 id="panelTitle"></h2><button id="closePanel" class="icon" aria-label="关闭面板"><i data-icon="close"></i></button></div><div id="panel"></div></aside>
+<div id="loading"><div><svg><use href="#logo"/></svg>正在装配发动机…</div></div>
+</body></html>
