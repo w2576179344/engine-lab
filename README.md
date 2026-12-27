@@ -4,6 +4,8 @@
 
 **一台可以旋转、拆解、调速的交互式 3D 发动机。**
 
+**简体中文** · [English](README.en.md)
+
 ![MIT License](https://img.shields.io/badge/License-MIT-2ea44f)
 ![WebGL](https://img.shields.io/badge/WebGL-2.0-orange)
 ![Platform](https://img.shields.io/badge/Platform-PC%20%7C%20Mobile-blue)
@@ -16,7 +18,9 @@
 
 ## 在线体验 / Live Demo
 
-### [▶ 立即体验发动机实验室](https://w2576179344.github.io/engine-lab/)
+### [▶ 国内直连版 / Mainland China mirror](https://gicp.fun/s/p9sl8n/)
+
+[GitHub Pages 国际访问版 / Global demo](https://w2576179344.github.io/engine-lab/)
 
 打开网址即可使用，也可下载源码后直接打开 `index.html`，无需安装。
 
